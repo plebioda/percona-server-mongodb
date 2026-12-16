@@ -5,15 +5,15 @@
   "upstream_ref": "mongodb/master",
   "is_up_to_date": false,
   "divergence": {
-    "commits_behind": 2602,
+    "commits_behind": 2627,
     "days_behind": 100,
-    "unmerged_oldest_age_days": 100.0653993599537,
-    "files_affected": 8797,
-    "total_additions": 643962,
-    "total_deletions": 188846,
+    "unmerged_oldest_age_days": 100.6834387709375,
+    "files_affected": 8822,
+    "total_additions": 646983,
+    "total_deletions": 189254,
     "date_range": {
       "first": "2026-09-07T00:30:56+00:00",
-      "last": "2026-12-09T00:01:09+00:00"
+      "last": "2026-12-09T16:42:54+00:00"
     }
   },
   "last_merged_commit": {
@@ -41,6 +41,256 @@
     "reason": "force:conflict"
   },
   "unmerged_commits": [
+    {
+      "sha": "9288a5627222f08ae7fb86f516da5e75d6cd61b1",
+      "short_sha": "9288a562722",
+      "date": "2026-12-09T16:42:54+00:00",
+      "author": {
+        "name": "Matt Olma",
+        "email": "67564577+mattsimply@users.noreply.github.com"
+      },
+      "summary": "SERVER-139552: Add benchmarks for limits testing for type inference (#68466)"
+    },
+    {
+      "sha": "7041e24c8602d3803d9cad260896d52f66b1491c",
+      "short_sha": "7041e24c860",
+      "date": "2026-12-09T16:23:51+00:00",
+      "author": {
+        "name": "Marco Bizzarri",
+        "email": "marco.bizzarri@mongodb.com"
+      },
+      "summary": "SERVER-130835 Check if validateShardIds can be moved in the c-tor of MergeCursorsStage (#68727)"
+    },
+    {
+      "sha": "b82784a29812f54cf0e059d58a2ce19643e99c61",
+      "short_sha": "b82784a2981",
+      "date": "2026-12-09T16:11:23+00:00",
+      "author": {
+        "name": "Yujin Kang Park",
+        "email": "36410031+ykangpark@users.noreply.github.com"
+      },
+      "summary": "SERVER-140671 Honor sinceVersion in DDL fuzz catalog refreshes (#68400)"
+    },
+    {
+      "sha": "d1a01b2f031fba06362f96156b8c86c60ad1a05a",
+      "short_sha": "d1a01b2f031",
+      "date": "2026-12-09T16:11:10+00:00",
+      "author": {
+        "name": "Yujin Kang Park",
+        "email": "36410031+ykangpark@users.noreply.github.com"
+      },
+      "summary": "SERVER-140676 ddl_stress_test_fuzz MoveChunkDDL make same shard no-op and bump source shard version (#68395)"
+    },
+    {
+      "sha": "ef10e28385ac4e2a9078e3c4de749ded96bb9c2d",
+      "short_sha": "ef10e28385a",
+      "date": "2026-12-09T16:09:02+00:00",
+      "author": {
+        "name": "Marco Bizzarri",
+        "email": "marco.bizzarri@mongodb.com"
+      },
+      "summary": "SERVER-88921 Remove featureFlagErrorAndLogValidationAction (#68505)"
+    },
+    {
+      "sha": "9879f95ff1b44f64fd5425381f1399f579032235",
+      "short_sha": "9879f95ff1b",
+      "date": "2026-12-09T15:52:17+00:00",
+      "author": {
+        "name": "mongo-pr-bot[bot]",
+        "email": "230616009+mongo-pr-bot[bot]@users.noreply.github.com"
+      },
+      "summary": "SERVER-110427 Update profiling data (#68815)"
+    },
+    {
+      "sha": "3198cb126e64a8e3314f578edba2f3a8c0a7dc29",
+      "short_sha": "3198cb126e6",
+      "date": "2026-12-09T15:47:09+00:00",
+      "author": {
+        "name": "Henri Nikku",
+        "email": "henri.nikku@mongodb.com"
+      },
+      "summary": "SERVER-140165 Do not push $match with regex before $group under non-simple collation (#68044)"
+    },
+    {
+      "sha": "56ce5710ab31ab7828d3ed9ba9b4fb9ae71d1c4e",
+      "short_sha": "56ce5710ab3",
+      "date": "2026-12-09T15:38:05+00:00",
+      "author": {
+        "name": "fotiniAlvanaki",
+        "email": "78495594+fotiniAlvanaki@users.noreply.github.com"
+      },
+      "summary": "SERVER-141199: Add (full, unique) memory figures to SBE (#67953)"
+    },
+    {
+      "sha": "973ad0e03e4686fb73788c3b7c79e3c262b7f4a9",
+      "short_sha": "973ad0e03e4",
+      "date": "2026-12-09T15:32:22+00:00",
+      "author": {
+        "name": "nicola cabiddu",
+        "email": "nicolacabiddu@gmail.com"
+      },
+      "summary": "SERVER-141302: Exclude change_stream_resume_gap_retargets.js from multi-stmt txn passthrough (#68832)"
+    },
+    {
+      "sha": "8054d8c63105ac1b70497d816f5f9927741eef59",
+      "short_sha": "8054d8c6310",
+      "date": "2026-12-09T14:43:48+00:00",
+      "author": {
+        "name": "Catalin Sumanaru",
+        "email": "catalin.sumanaru@mongodb.com"
+      },
+      "summary": "SERVER-68055 Cover analyze in database versioning tests (#68728)"
+    },
+    {
+      "sha": "b5dceb58a4a31357d3d04af35df79f3ef84be282",
+      "short_sha": "b5dceb58a4a",
+      "date": "2026-12-09T14:43:01+00:00",
+      "author": {
+        "name": "lmestres",
+        "email": "90823901+lmestres@users.noreply.github.com"
+      },
+      "summary": "SERVER-140828 Enable the disagg equivalent of causally_consistent_jscore_passthrough suite (#68534)"
+    },
+    {
+      "sha": "fc51c5eb6b5669321b89a1126eb8ffcc70910cce",
+      "short_sha": "fc51c5eb6b5",
+      "date": "2026-12-09T14:39:13+00:00",
+      "author": {
+        "name": "David Jahn",
+        "email": "david.a.jahn@gmail.com"
+      },
+      "summary": "SERVER-42789 Report the number of documents returned by an aggregate's data access plan (#68455)"
+    },
+    {
+      "sha": "866a511bde8e888ff815699b10dddd9f7f6f5611",
+      "short_sha": "866a511bde8",
+      "date": "2026-12-09T14:08:34+00:00",
+      "author": {
+        "name": "joseph obaraye",
+        "email": "joseph.obaraye@mongodb.com"
+      },
+      "summary": "SERVER-139910 Publish primary session records to the table on commit (#68437)"
+    },
+    {
+      "sha": "25ef676079b05545ee0c7893f4874e136c8d7521",
+      "short_sha": "25ef676079b",
+      "date": "2026-12-09T13:48:40+00:00",
+      "author": {
+        "name": "Ryan Roelke",
+        "email": "rroelke@users.noreply.github.com"
+      },
+      "summary": "SERVER-140600: ChangeStreamSourceOperator waits for durable checkpoint after buffered initial sync finishes (#68626)"
+    },
+    {
+      "sha": "f73335256f3af7ed7b66a5cedb857479ac9b1e6e",
+      "short_sha": "f73335256f3",
+      "date": "2026-12-09T13:34:40+00:00",
+      "author": {
+        "name": "Vesko Karaganev",
+        "email": "vesko.karaganev@mongodb.com"
+      },
+      "summary": "SERVER-140537 Improve guards, logic and use of getPathType() (#68513)"
+    },
+    {
+      "sha": "eabf4d13c003f435911b95fb1850b9815c09e8fd",
+      "short_sha": "eabf4d13c00",
+      "date": "2026-12-09T13:05:11+00:00",
+      "author": {
+        "name": "Enrico Golfieri",
+        "email": "enrico.golfieri@mongodb.com"
+      },
+      "summary": "SERVER-140867 Tolerate sessions UUID mismatches after drop of system.session (#68410)"
+    },
+    {
+      "sha": "9be02664e46ae56bef194ee590a3bed53ac8f858",
+      "short_sha": "9be02664e46",
+      "date": "2026-12-09T12:46:13+00:00",
+      "author": {
+        "name": "Projjal Chanda",
+        "email": "projjal.chanda@mongodb.com"
+      },
+      "summary": "SERVER-140396 Make jstests independent of the order of unsorted collection scan results (#67946)"
+    },
+    {
+      "sha": "8856c18df85ba7b7857b59b351aef884c6e79b05",
+      "short_sha": "8856c18df85",
+      "date": "2026-12-09T12:29:25+00:00",
+      "author": {
+        "name": "fotiniAlvanaki",
+        "email": "78495594+fotiniAlvanaki@users.noreply.github.com"
+      },
+      "summary": "SERVER-137780 Create an MCA for each producer (#68149)"
+    },
+    {
+      "sha": "4c631eeda8390d68f07c9f416d696323b21dbac7",
+      "short_sha": "4c631eeda83",
+      "date": "2026-12-09T11:35:12+00:00",
+      "author": {
+        "name": "nicola cabiddu",
+        "email": "nicolacabiddu@gmail.com"
+      },
+      "summary": "SERVER-139773: Reject non-Mongo keyVaultClient in auto encryption options (#67368)"
+    },
+    {
+      "sha": "6105e5da2a07481a432aade4d72d15e18a0fc718",
+      "short_sha": "6105e5da2a0",
+      "date": "2026-12-09T10:34:03+00:00",
+      "author": {
+        "name": "lmestres",
+        "email": "90823901+lmestres@users.noreply.github.com"
+      },
+      "summary": "SERVER-141116 Ensure add_shard_refurbish.js checkpoints cleanup before restart. (#68632)"
+    },
+    {
+      "sha": "decd9870a09e805f51e264cfc3f9dfe5c94d4809",
+      "short_sha": "decd9870a09",
+      "date": "2026-12-09T10:32:09+00:00",
+      "author": {
+        "name": "Marco Bizzarri",
+        "email": "marco.bizzarri@mongodb.com"
+      },
+      "summary": "SERVER-120594 Migrate _cleanUpClusterParameters to a separate FCV Step (#67988)"
+    },
+    {
+      "sha": "ba6979153f57f76912d0ad316254e29e5819056c",
+      "short_sha": "ba6979153f5",
+      "date": "2026-12-09T10:17:43+00:00",
+      "author": {
+        "name": "Jack Keenan",
+        "email": "jack.keenan@mongodb.com"
+      },
+      "summary": "SERVER-138336 Convert SBE MONGO_UNREACHABLE to MONGO_UNREACHABLE_TASSERT (#68275)"
+    },
+    {
+      "sha": "7f345f0213d03d42a254563c6f8e65424d5de5e3",
+      "short_sha": "7f345f0213d",
+      "date": "2026-12-09T09:57:23+00:00",
+      "author": {
+        "name": "fotiniAlvanaki",
+        "email": "78495594+fotiniAlvanaki@users.noreply.github.com"
+      },
+      "summary": "SERVER-140666 Call prepare at the end of prepareSlotBasedExecutableTree (#68766)"
+    },
+    {
+      "sha": "95c1b355901542fe83d34cea7fdf075d5d952a84",
+      "short_sha": "95c1b355901",
+      "date": "2026-12-09T09:43:03+00:00",
+      "author": {
+        "name": "auto-revert-app[bot]",
+        "email": "166078896+auto-revert-app[bot]@users.noreply.github.com"
+      },
+      "summary": "Revert \"SERVER-134224: Attribute query stats time to the winning plan ranker (#68374)\" (#68827)"
+    },
+    {
+      "sha": "0bacef21fe2fa3441ac72388e9804ebaf2e84a49",
+      "short_sha": "0bacef21fe2",
+      "date": "2026-12-09T09:11:39+00:00",
+      "author": {
+        "name": "fotiniAlvanaki",
+        "email": "78495594+fotiniAlvanaki@users.noreply.github.com"
+      },
+      "summary": "SERVER-140947 Remove unused _resumeRecordIdSlot (#68742)"
+    },
     {
       "sha": "32cbe344792431f85e174d7836bd903ed7200e84",
       "short_sha": "32cbe344792",
@@ -29466,10 +29716,33 @@
           "src/mongo/db/repl/initial_sync/initial_syncer.h"
         ]
       }
+    },
+    {
+      "commit": {
+        "sha": "9be02664e46ae56bef194ee590a3bed53ac8f858",
+        "short_sha": "9be02664e46",
+        "date": "2026-12-09T12:46:13+00:00",
+        "author": {
+          "name": "Projjal Chanda",
+          "email": "projjal.chanda@mongodb.com"
+        },
+        "summary": "SERVER-140396 Make jstests independent of the order of unsorted collection scan results (#67946)"
+      },
+      "strategy_name": "huge_commit",
+      "result": {
+        "expression": "(num_of_files >= 100 or num_of_lines >= 5000 or num_of_dirs > 10)",
+        "evaluated_vars": {
+          "num_of_files": 11,
+          "num_of_lines": 78,
+          "lines_added": 53,
+          "lines_deleted": 25,
+          "num_of_dirs": 11
+        }
+      }
     }
   ],
   "repo_url": "https://github.com/plebioda/percona-server-mongodb",
-  "generated_at": "2026-12-16 02:04:38",
+  "generated_at": "2026-12-16 16:54:35",
   "branch_name": "master",
   "display_name": "master"
 }

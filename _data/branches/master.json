@@ -5,15 +5,15 @@
   "upstream_ref": "mongodb/master",
   "is_up_to_date": false,
   "divergence": {
-    "commits_behind": 3034,
-    "days_behind": 113,
-    "unmerged_oldest_age_days": 113.59414412636575,
-    "files_affected": 9596,
-    "total_additions": 769143,
-    "total_deletions": 206737,
+    "commits_behind": 3072,
+    "days_behind": 114,
+    "unmerged_oldest_age_days": 114.55828927665509,
+    "files_affected": 9667,
+    "total_additions": 782466,
+    "total_deletions": 207102,
     "date_range": {
       "first": "2026-09-07T00:30:56+00:00",
-      "last": "2026-12-22T09:58:39+00:00"
+      "last": "2026-12-23T13:33:06+00:00"
     }
   },
   "last_merged_commit": {
@@ -41,6 +41,386 @@
     "reason": "force:conflict"
   },
   "unmerged_commits": [
+    {
+      "sha": "07e3b364447448d82b851883f970c77da4858765",
+      "short_sha": "07e3b364447",
+      "date": "2026-12-23T13:33:06+00:00",
+      "author": {
+        "name": "mongodb-sage-bot[bot]",
+        "email": "247496174+mongodb-sage-bot[bot]@users.noreply.github.com"
+      },
+      "summary": "SERVER-142071  Ensure yieldPolicy referenced by the plan stays alive longer than the plan (#69705)"
+    },
+    {
+      "sha": "c3429d7482adbf81a701340de30503e4f01d1854",
+      "short_sha": "c3429d7482a",
+      "date": "2026-12-23T13:31:05+00:00",
+      "author": {
+        "name": "Jack Keenan",
+        "email": "jack.keenan@mongodb.com"
+      },
+      "summary": "SERVER-140456 Add QueryKnobPlanCacheHash and cache it on QueryKnobSnapshot (#69929)"
+    },
+    {
+      "sha": "51c812991a3aa4f8d887df74cbb4cc27cd5b94fe",
+      "short_sha": "51c812991a3",
+      "date": "2026-12-23T12:42:57+00:00",
+      "author": {
+        "name": "Max Verbinnen",
+        "email": "64088654+Max-Verbinnen@users.noreply.github.com"
+      },
+      "summary": "SERVER-142347 Skip the sample walk for trivially true filters in sampling CE (#69937)"
+    },
+    {
+      "sha": "0070a775ec553f7e46dfc505930c15e13df69549",
+      "short_sha": "0070a775ec5",
+      "date": "2026-12-23T10:56:57+00:00",
+      "author": {
+        "name": "Marcos Grillo",
+        "email": "marcos.grillo@mongodb.com"
+      },
+      "summary": "SERVER-137626 Prevent failing setFCV on upgrade when a plain view fails to be converted to a viewless timeseries (#69837)"
+    },
+    {
+      "sha": "255b509ff1f47103de304061448abeeedb9ec7b2",
+      "short_sha": "255b509ff1f",
+      "date": "2026-12-23T10:26:30+00:00",
+      "author": {
+        "name": "mongo-pr-bot[bot]",
+        "email": "230616009+mongo-pr-bot[bot]@users.noreply.github.com"
+      },
+      "summary": "SERVER-110427 Update profiling data (#70002)"
+    },
+    {
+      "sha": "6b63ce8b2dc839f46c4fa589e82a58bedbba259f",
+      "short_sha": "6b63ce8b2dc",
+      "date": "2026-12-23T09:37:27+00:00",
+      "author": {
+        "name": "mongodb-sage-bot[bot]",
+        "email": "247496174+mongodb-sage-bot[bot]@users.noreply.github.com"
+      },
+      "summary": "SERVER-135338: Exclude join optimization TPC-H suites from burn_in (#69931)"
+    },
+    {
+      "sha": "12843791823814d148e5bd0fc3b1f5fab8e59fa9",
+      "short_sha": "12843791823",
+      "date": "2026-12-23T09:13:21+00:00",
+      "author": {
+        "name": "Serhii Lysenko",
+        "email": "serhii.lysenko@mongodb.com"
+      },
+      "summary": "SERVER-141943: Restore query knobs and failpoints per node (#69463)"
+    },
+    {
+      "sha": "bea4c1febf1b25ecbf79f0d14177db4e0dd3add6",
+      "short_sha": "bea4c1febf1",
+      "date": "2026-12-23T09:00:10+00:00",
+      "author": {
+        "name": "Alberto Massari",
+        "email": "alberto.massari@mongodb.com"
+      },
+      "summary": "SERVER-142335 Release transaction locks on failure (#69935)"
+    },
+    {
+      "sha": "c0b7ce449e74018387b1c41931b9605d908284b6",
+      "short_sha": "c0b7ce449e7",
+      "date": "2026-12-23T00:25:52+00:00",
+      "author": {
+        "name": "Sarah Kelley",
+        "email": "sarah.kelley@mongodb.com"
+      },
+      "summary": "SERVER-113063 Remove config version skip from query golden sharding disagg suite (#69429)"
+    },
+    {
+      "sha": "d7893eefae5a9872d0efd280ec7a7fc69b9ff19f",
+      "short_sha": "d7893eefae5",
+      "date": "2026-12-22T23:59:09+00:00",
+      "author": {
+        "name": "CALVIN NGUYEN",
+        "email": "calvin.nguyen@mongodb.com"
+      },
+      "summary": "SERVER-136686 Reject non-object receivers in RegExp.prototype.toJSON (#64146)"
+    },
+    {
+      "sha": "ad6366a83231b5d5db226e7fcc364fbfdbe9ab92",
+      "short_sha": "ad6366a8323",
+      "date": "2026-12-22T23:39:07+00:00",
+      "author": {
+        "name": "Aaron B",
+        "email": "aaron.balsara@mongodb.com"
+      },
+      "summary": "SERVER-142253 Provide a timestamp when creating the oplog in disagg (#69810)"
+    },
+    {
+      "sha": "0f269d5fcd638a45d9a505af37bfc626aea59c67",
+      "short_sha": "0f269d5fcd6",
+      "date": "2026-12-22T23:14:38+00:00",
+      "author": {
+        "name": "Jan",
+        "email": "jsteemann@users.noreply.github.com"
+      },
+      "summary": "SERVER-142270: Skip redundant end-of-transaction lookback when resuming from EOT token (#69805)"
+    },
+    {
+      "sha": "aa657132a7d031e8c68c74fc74a9ab9029716cbb",
+      "short_sha": "aa657132a7d",
+      "date": "2026-12-22T22:10:01+00:00",
+      "author": {
+        "name": "Finley Lau",
+        "email": "finley.lau@mongodb.com"
+      },
+      "summary": "SERVER-138594 Metrics grammar binder in the IDL compiler (#69843)"
+    },
+    {
+      "sha": "c69d72ba4ddaa95eba3e8c508e6eb3d97a940462",
+      "short_sha": "c69d72ba4dd",
+      "date": "2026-12-22T22:00:54+00:00",
+      "author": {
+        "name": "Chye Lin Chee",
+        "email": "chyelin.chee@mongodb.com"
+      },
+      "summary": "SERVER-142029 Wait for SChannel to send the configured certificate before validating for Windows SSL Manager (#69662)"
+    },
+    {
+      "sha": "6f880a265293bcb295daaaeae2b5c4e310d5b13d",
+      "short_sha": "6f880a26529",
+      "date": "2026-12-22T21:56:26+00:00",
+      "author": {
+        "name": "wt-vendoring-bot[bot]",
+        "email": "169275211+wt-vendoring-bot[bot]@users.noreply.github.com"
+      },
+      "summary": "Import wiredtiger: f86f4b4c125a04514772f5f782749436b1a71848 from branch mongodb-master (#69934)"
+    },
+    {
+      "sha": "62f87d6af65346f9061e5ccaea6475a8b54f9e40",
+      "short_sha": "62f87d6af65",
+      "date": "2026-12-22T21:43:08+00:00",
+      "author": {
+        "name": "Ayesha Islam",
+        "email": "ayeshhaislamm@gmail.com"
+      },
+      "summary": "SERVER-142206 Add featureFlagPrimaryDrivenIndexBuildsScanSortOffloading to disabled list (#69962)"
+    },
+    {
+      "sha": "a872e76a60e1eaa7aed9242d98cfca2513fa397b",
+      "short_sha": "a872e76a60e",
+      "date": "2026-12-22T21:21:02+00:00",
+      "author": {
+        "name": "Benjamin Pearce",
+        "email": "benjamin.pearce@mongodb.com"
+      },
+      "summary": "SERVER-140917 Allow batching when change streams pre/post image is enabled (#69411)"
+    },
+    {
+      "sha": "41a05a280651d6140797d0757155f46cfba7cb29",
+      "short_sha": "41a05a28065",
+      "date": "2026-12-22T21:07:46+00:00",
+      "author": {
+        "name": "Finley Lau",
+        "email": "finley.lau@mongodb.com"
+      },
+      "summary": "SERVER-138593 Metrics grammar and parser in the IDL compiler (#69828)"
+    },
+    {
+      "sha": "580c66e11ec1a2284459727ff20cb89ff3fcf193",
+      "short_sha": "580c66e11ec",
+      "date": "2026-12-22T20:12:10+00:00",
+      "author": {
+        "name": "Chi-I Huang",
+        "email": "8468853+chiihuang@users.noreply.github.com"
+      },
+      "summary": "SERVER-137436 Record query stats for bulkWrite ops on mongos (#67049)"
+    },
+    {
+      "sha": "c520f3108b60970f661266753d99aafacb12fc97",
+      "short_sha": "c520f3108b6",
+      "date": "2026-12-22T19:30:53+00:00",
+      "author": {
+        "name": "Joe Meehean",
+        "email": "32913758+jmeehean@users.noreply.github.com"
+      },
+      "summary": "SERVER-142309 Pull the dns_container_tester.js ubi8 image through DevProd ECR (#69911)"
+    },
+    {
+      "sha": "60c64761d04f0960ed8e9acba6d01a02ab70914f",
+      "short_sha": "60c64761d04",
+      "date": "2026-12-22T19:23:12+00:00",
+      "author": {
+        "name": "Matt Olma",
+        "email": "67564577+mattsimply@users.noreply.github.com"
+      },
+      "summary": "Revert \"SERVER-80803 Enable feature flag featureFlagQueryTypeInference\" (#69961)"
+    },
+    {
+      "sha": "39f3b206e85339c5672c08376f29739fcd831326",
+      "short_sha": "39f3b206e85",
+      "date": "2026-12-22T19:19:39+00:00",
+      "author": {
+        "name": "Nick Zolnierz",
+        "email": "nicholas.zolnierz@mongodb.com"
+      },
+      "summary": "SERVER-137970 Support hybrid parallel collection scans (#67852)"
+    },
+    {
+      "sha": "948965417b618566e55cdf620d5606b8f7370255",
+      "short_sha": "948965417b6",
+      "date": "2026-12-22T19:07:08+00:00",
+      "author": {
+        "name": "joseph obaraye",
+        "email": "joseph.obaraye@mongodb.com"
+      },
+      "summary": "SERVER-142301  Fix data race on onUpdateFn in PipelinedOplogApplierRunTest tests (#69875)"
+    },
+    {
+      "sha": "b66305ff94d8b8fb5fec417fb7ec57557f97ab1d",
+      "short_sha": "b66305ff94d",
+      "date": "2026-12-22T18:57:13+00:00",
+      "author": {
+        "name": "Daniel Moody",
+        "email": "dmoody256@gmail.com"
+      },
+      "summary": "SERVER-142300: Measure EngFlow ELB transfer on Server builds (#69839)"
+    },
+    {
+      "sha": "bcab7c27506da882693c9cf07f00be343d50153a",
+      "short_sha": "bcab7c27506",
+      "date": "2026-12-22T18:48:19+00:00",
+      "author": {
+        "name": "Thomas Goyne",
+        "email": "thomas.goyne@mongodb.com"
+      },
+      "summary": "SERVER-142239: Clean up leftover tables from completed primary-driven index builds (#69796)"
+    },
+    {
+      "sha": "89e8638b32878f1b6e2fd1a6c590f0fba5f1b757",
+      "short_sha": "89e8638b328",
+      "date": "2026-12-22T17:37:26+00:00",
+      "author": {
+        "name": "rajeshpatil22",
+        "email": "rajesh.patil@mongodb.com"
+      },
+      "summary": "SERVER-141497 Count SECBUG triage time per team  (#69772)"
+    },
+    {
+      "sha": "fb5c8192f7686dd6ba1726c4332c93fd68811b2e",
+      "short_sha": "fb5c8192f76",
+      "date": "2026-12-22T17:37:11+00:00",
+      "author": {
+        "name": "Wei Hu",
+        "email": "wei.hu@mongodb.com"
+      },
+      "summary": "SERVER-128117 Check index build resumed via metric (#69574)"
+    },
+    {
+      "sha": "ed0f2f88e0579580c4aa1e54b9dc4e6713777137",
+      "short_sha": "ed0f2f88e05",
+      "date": "2026-12-22T17:32:29+00:00",
+      "author": {
+        "name": "Daniel Moody",
+        "email": "dmoody256@gmail.com"
+      },
+      "summary": "SERVER-142305: Enable WSL2 action staging and supervision by default (#69635)"
+    },
+    {
+      "sha": "fa4ca62f919c2f49c4d01791f9e877fc70b4a555",
+      "short_sha": "fa4ca62f919",
+      "date": "2026-12-22T16:44:38+00:00",
+      "author": {
+        "name": "winstonzmdb",
+        "email": "103599738+winstonzmdb@users.noreply.github.com"
+      },
+      "summary": "SERVER-142327: Build enterprise-macos-arm64 natively instead of with the macOS cross configs (#69876)"
+    },
+    {
+      "sha": "762b230d865290d13cf23d5fca4edaf95fab4b97",
+      "short_sha": "762b230d865",
+      "date": "2026-12-22T16:27:43+00:00",
+      "author": {
+        "name": "auto-revert-app[bot]",
+        "email": "166078896+auto-revert-app[bot]@users.noreply.github.com"
+      },
+      "summary": "Revert \"SERVER-141941 Expand timeseries bucket bounding rect so $geoIntersects does not prune points on S2 face seams (#69477)\" (#69936)"
+    },
+    {
+      "sha": "cce7f584483fcf664959a16d1767a69747ccf6fa",
+      "short_sha": "cce7f584483",
+      "date": "2026-12-22T16:01:32+00:00",
+      "author": {
+        "name": "Xuerui Fa",
+        "email": "xuerui.fa@mongodb.com"
+      },
+      "summary": "SERVER-138231: Logical initial sync joins the Replicated RecordIds group (#68322)"
+    },
+    {
+      "sha": "36b75d7adc7baac704ed828660e5d77646fffb53",
+      "short_sha": "36b75d7adc7",
+      "date": "2026-12-22T15:44:58+00:00",
+      "author": {
+        "name": "Indy Prentice",
+        "email": "iprentic@users.noreply.github.com"
+      },
+      "summary": "SERVER-135299: Do not vote in elections in an initialized replset when in startup2 state (#69673)"
+    },
+    {
+      "sha": "d47ede7ef68173b13b8d12254a2ef405b802bf13",
+      "short_sha": "d47ede7ef68",
+      "date": "2026-12-22T14:22:13+00:00",
+      "author": {
+        "name": "Carlos Alonso",
+        "email": "c.alonso@mongodb.com"
+      },
+      "summary": "SERVER-137095. Migrate TODOs (#69932)"
+    },
+    {
+      "sha": "d20a71ca9c45999a2662e399733b7047eb2be1e2",
+      "short_sha": "d20a71ca9c4",
+      "date": "2026-12-22T13:51:22+00:00",
+      "author": {
+        "name": "Ali Mir",
+        "email": "ali.mir@mongodb.com"
+      },
+      "summary": "SERVER-140834 Add getSessionTable test command (#69525)"
+    },
+    {
+      "sha": "2d389dbd6b602af139737d75f42db5a1202b013f",
+      "short_sha": "2d389dbd6b6",
+      "date": "2026-12-22T12:26:46+00:00",
+      "author": {
+        "name": "nicola cabiddu",
+        "email": "nicolacabiddu@gmail.com"
+      },
+      "summary": "SERVER-129367 Enable feature flag for change stream errors as events (#69827)"
+    },
+    {
+      "sha": "960a613295af382973e33e24a8edd8e4440a9776",
+      "short_sha": "960a613295a",
+      "date": "2026-12-22T11:56:15+00:00",
+      "author": {
+        "name": "nicola cabiddu",
+        "email": "nicolacabiddu@gmail.com"
+      },
+      "summary": "SERVER-142277: Skip findAndModify query stats registration for invalid projections (#69835)"
+    },
+    {
+      "sha": "84965dd9b134ceb7092b307e7a6665da35f56bf2",
+      "short_sha": "84965dd9b13",
+      "date": "2026-12-22T11:54:12+00:00",
+      "author": {
+        "name": "Carlos Alonso",
+        "email": "c.alonso@mongodb.com"
+      },
+      "summary": "SERVER-136768. Reassign TODO (#69930)"
+    },
+    {
+      "sha": "bd8fa56302ede006f4f6ecf8b03009ee76e2d02e",
+      "short_sha": "bd8fa56302e",
+      "date": "2026-12-22T11:24:11+00:00",
+      "author": {
+        "name": "Carlos Alonso",
+        "email": "c.alonso@mongodb.com"
+      },
+      "summary": "SERVER-136763. Remove stale TODO (#69928)"
+    },
     {
       "sha": "7f74266194ddda9fe95d54febd309c66b9df2b81",
       "short_sha": "7f74266194d",
@@ -34232,10 +34612,47 @@
           "num_of_dirs": 11
         }
       }
+    },
+    {
+      "commit": {
+        "sha": "cce7f584483fcf664959a16d1767a69747ccf6fa",
+        "short_sha": "cce7f584483",
+        "date": "2026-12-22T16:01:32+00:00",
+        "author": {
+          "name": "Xuerui Fa",
+          "email": "xuerui.fa@mongodb.com"
+        },
+        "summary": "SERVER-138231: Logical initial sync joins the Replicated RecordIds group (#68322)"
+      },
+      "strategy_name": "important_files",
+      "result": {
+        "matched_files": [
+          "src/mongo/db/repl/initial_sync/initial_syncer.cpp",
+          "src/mongo/db/repl/initial_sync/initial_syncer.h"
+        ]
+      }
+    },
+    {
+      "commit": {
+        "sha": "bcab7c27506da882693c9cf07f00be343d50153a",
+        "short_sha": "bcab7c27506",
+        "date": "2026-12-22T18:48:19+00:00",
+        "author": {
+          "name": "Thomas Goyne",
+          "email": "thomas.goyne@mongodb.com"
+        },
+        "summary": "SERVER-142239: Clean up leftover tables from completed primary-driven index builds (#69796)"
+      },
+      "strategy_name": "important_files",
+      "result": {
+        "matched_files": [
+          "src/mongo/db/storage/storage_engine.h"
+        ]
+      }
     }
   ],
   "repo_url": "https://github.com/plebioda/percona-server-mongodb",
-  "generated_at": "2026-12-29 14:46:08",
+  "generated_at": "2026-12-30 13:54:20",
   "branch_name": "master",
   "display_name": "master"
 }

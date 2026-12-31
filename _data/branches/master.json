@@ -5,15 +5,15 @@
   "upstream_ref": "mongodb/master",
   "is_up_to_date": false,
   "divergence": {
-    "commits_behind": 3072,
-    "days_behind": 114,
-    "unmerged_oldest_age_days": 114.55828927665509,
-    "files_affected": 9667,
-    "total_additions": 782466,
-    "total_deletions": 207102,
+    "commits_behind": 3096,
+    "days_behind": 115,
+    "unmerged_oldest_age_days": 115.56669623668982,
+    "files_affected": 9725,
+    "total_additions": 787181,
+    "total_deletions": 209241,
     "date_range": {
       "first": "2026-09-07T00:30:56+00:00",
-      "last": "2026-12-23T13:33:06+00:00"
+      "last": "2026-12-24T10:42:36+00:00"
     }
   },
   "last_merged_commit": {
@@ -41,6 +41,246 @@
     "reason": "force:conflict"
   },
   "unmerged_commits": [
+    {
+      "sha": "4d3be72adff66196df5a0659334f15e04f05b101",
+      "short_sha": "4d3be72adff",
+      "date": "2026-12-24T10:42:36+00:00",
+      "author": {
+        "name": "Catalin Sumanaru",
+        "email": "catalin.sumanaru@mongodb.com"
+      },
+      "summary": "SERVER-140678 Add internalQueryDisablePersistentStats runtime knob (#69824)"
+    },
+    {
+      "sha": "c848076449ea7ef10dbfa5f3c98a2acc0c20a7fa",
+      "short_sha": "c848076449e",
+      "date": "2026-12-24T09:04:10+00:00",
+      "author": {
+        "name": "Yujin Kang Park",
+        "email": "36410031+ykangpark@users.noreply.github.com"
+      },
+      "summary": "SERVER-142408 Re-enable jstests/noPassthrough/catalog/server_status_catalog_stats.js in DSC (#70040)"
+    },
+    {
+      "sha": "35fac6e2922685cb73b82604fe19d1d6ad98ba3e",
+      "short_sha": "35fac6e2922",
+      "date": "2026-12-24T04:02:46+00:00",
+      "author": {
+        "name": "wt-vendoring-bot[bot]",
+        "email": "169275211+wt-vendoring-bot[bot]@users.noreply.github.com"
+      },
+      "summary": "Import wiredtiger: 80e05a288798a2cbaf8e8425475d1df966297545 from branch mongodb-master (#70021)"
+    },
+    {
+      "sha": "aaed8d91de7c5f6e5497e5e42726e4ef76e10ab3",
+      "short_sha": "aaed8d91de7",
+      "date": "2026-12-24T03:19:23+00:00",
+      "author": {
+        "name": "Zack Winter",
+        "email": "3457246+zackwintermdb@users.noreply.github.com"
+      },
+      "summary": "SERVER-142440: Shard burn-in bazel resmoke suites (#70090)"
+    },
+    {
+      "sha": "45a9581e7630bbb4e184c0d7ea9c21fbedb8bd42",
+      "short_sha": "45a9581e763",
+      "date": "2026-12-24T02:33:05+00:00",
+      "author": {
+        "name": "Dusan Vasiljevic",
+        "email": "dusan-vas-github@dusanv.com"
+      },
+      "summary": "SERVER-137936: Add wiredTigerEvictionThreadsFixed to server parameters (#70007)"
+    },
+    {
+      "sha": "07e8c88fc30a3e0656ce3883df7a29ec68420774",
+      "short_sha": "07e8c88fc30",
+      "date": "2026-12-23T23:20:01+00:00",
+      "author": {
+        "name": "winstonzmdb",
+        "email": "103599738+winstonzmdb@users.noreply.github.com"
+      },
+      "summary": "SERVER-142438: Bump AL2023 remote execution container to patched brotli (#69980)"
+    },
+    {
+      "sha": "b5126f571f8de6de388a58d4c2863e40fdc60116",
+      "short_sha": "b5126f571f8",
+      "date": "2026-12-23T22:03:17+00:00",
+      "author": {
+        "name": "Benjamin Pearce",
+        "email": "benjamin.pearce@mongodb.com"
+      },
+      "summary": "SERVER-142421 Move RecordStoreSlicer into src/db/storage (#70039)"
+    },
+    {
+      "sha": "80e1bcb8ee9a48c30561b53f305a784194804683",
+      "short_sha": "80e1bcb8ee9",
+      "date": "2026-12-23T21:45:46+00:00",
+      "author": {
+        "name": "CALVIN NGUYEN",
+        "email": "calvin.nguyen@mongodb.com"
+      },
+      "summary": "SERVER-137501 $where uses new Wizer snapshots rather than using ScopeCache (#64071)"
+    },
+    {
+      "sha": "a9a70d05694b5539835d43c8e6ceb3a28ca8735b",
+      "short_sha": "a9a70d05694",
+      "date": "2026-12-23T20:10:14+00:00",
+      "author": {
+        "name": "CALVIN NGUYEN",
+        "email": "calvin.nguyen@mongodb.com"
+      },
+      "summary": "SERVER-135003 Wrap $where and map documents without copying them into the WASM guest (#64070)"
+    },
+    {
+      "sha": "4e24e3c1e2fb358e6c8c679b0210e1599096c713",
+      "short_sha": "4e24e3c1e2f",
+      "date": "2026-12-23T18:43:57+00:00",
+      "author": {
+        "name": "Ayesha Islam",
+        "email": "ayeshhaislamm@gmail.com"
+      },
+      "summary": "SERVER-142207 extract updateMetrics counters for pdib use (#69948)"
+    },
+    {
+      "sha": "b4a322a5765af1d6057b6b5b4015018524e5246a",
+      "short_sha": "b4a322a5765",
+      "date": "2026-12-23T18:27:23+00:00",
+      "author": {
+        "name": "Zack Winter",
+        "email": "3457246+zackwintermdb@users.noreply.github.com"
+      },
+      "summary": "SERVER-142387 Count compile costs in the LLM test selector (#69995)"
+    },
+    {
+      "sha": "d42907caa2417ef3c0229d8b4a1edce1e7dedb0c",
+      "short_sha": "d42907caa24",
+      "date": "2026-12-23T18:17:46+00:00",
+      "author": {
+        "name": "Ayesha Islam",
+        "email": "ayeshhaislamm@gmail.com"
+      },
+      "summary": "SERVER-142143 Add parameter to set number of collection partitions for PDIB (#69971)"
+    },
+    {
+      "sha": "99d086d8f17d8020b0cb34a13bcb38b8df22754b",
+      "short_sha": "99d086d8f17",
+      "date": "2026-12-23T18:08:54+00:00",
+      "author": {
+        "name": "ppolato",
+        "email": "82828243+ppolato@users.noreply.github.com"
+      },
+      "summary": "SERVER-142416 Stop executing resetPlacementHistory when finalizing a setFCV upgrade operation (#70028)"
+    },
+    {
+      "sha": "11ce5798ea0edae50cfb7082ca070dfcb9ed7943",
+      "short_sha": "11ce5798ea0",
+      "date": "2026-12-23T18:05:11+00:00",
+      "author": {
+        "name": "Zack Winter",
+        "email": "3457246+zackwintermdb@users.noreply.github.com"
+      },
+      "summary": "SERVER-142360: Bump mongo-task-generator to v3.11.5 (#69955)"
+    },
+    {
+      "sha": "e92bb5bb5a7598a3ec2131d8e9f5d4d824e56d4d",
+      "short_sha": "e92bb5bb5a7",
+      "date": "2026-12-23T17:54:17+00:00",
+      "author": {
+        "name": "Zack Winter",
+        "email": "3457246+zackwintermdb@users.noreply.github.com"
+      },
+      "summary": "SERVER-142386: Run no_passthrough on three hosts (#69999)"
+    },
+    {
+      "sha": "28c8f2cc59c263e4f31f4b6c5f086e1eb8e0dffb",
+      "short_sha": "28c8f2cc59c",
+      "date": "2026-12-23T17:40:38+00:00",
+      "author": {
+        "name": "Zack Winter",
+        "email": "3457246+zackwintermdb@users.noreply.github.com"
+      },
+      "summary": "SERVER-142381: Cap burn-in cost in LLM test selector patches (#69993)"
+    },
+    {
+      "sha": "0a131606814403477e12138f26095a5df7441cac",
+      "short_sha": "0a131606814",
+      "date": "2026-12-23T17:34:50+00:00",
+      "author": {
+        "name": "CALVIN NGUYEN",
+        "email": "calvin.nguyen@mongodb.com"
+      },
+      "summary": "SERVER-135003 Isolate users in WASM - Create every WASM bridge from a Wizer snapshot (#64069)"
+    },
+    {
+      "sha": "772263d123a4cf92971c707b88ed885cdd03a06b",
+      "short_sha": "772263d123a",
+      "date": "2026-12-23T16:51:28+00:00",
+      "author": {
+        "name": "adriangzz",
+        "email": "adriangonzalezmontemayor@gmail.com"
+      },
+      "summary": "SERVER-89541 Pin oscrypto to upstream commit with OpenSSL version fix  (#69988)"
+    },
+    {
+      "sha": "200fdbec4450babf60441a1b4178e047fa4d8634",
+      "short_sha": "200fdbec445",
+      "date": "2026-12-23T16:30:07+00:00",
+      "author": {
+        "name": "Matt Olma",
+        "email": "67564577+mattsimply@users.noreply.github.com"
+      },
+      "summary": "SERVER-141704: Unify arrayness and type assertions in $_internalAssertDataAssumptions (#69270)"
+    },
+    {
+      "sha": "49ba813c0d64888f31b00195b4637b67b92c87ec",
+      "short_sha": "49ba813c0d6",
+      "date": "2026-12-23T15:56:18+00:00",
+      "author": {
+        "name": "nicola cabiddu",
+        "email": "nicolacabiddu@gmail.com"
+      },
+      "summary": "SERVER-142194 Interrupted WASM JS scopes must not flush the scope cache as OOM (#69861)"
+    },
+    {
+      "sha": "84df198f971bb890bda57e5d4967af4f3ba865a2",
+      "short_sha": "84df198f971",
+      "date": "2026-12-23T15:32:50+00:00",
+      "author": {
+        "name": "Igor Praznik",
+        "email": "95708172+igpraznik@users.noreply.github.com"
+      },
+      "summary": "SERVER-141452 Restore incoming FCV after eligible FCV-changing FSM workloads (#69838)"
+    },
+    {
+      "sha": "af827834ba55c8b1cda7afda23fcd46a3a257a1b",
+      "short_sha": "af827834ba5",
+      "date": "2026-12-23T14:19:53+00:00",
+      "author": {
+        "name": "Didier Nadeau",
+        "email": "didier.nadeau@mongodb.com"
+      },
+      "summary": "SERVER-142330 Reserve log IDs 80000000-80999999 for ANPL (#69917)"
+    },
+    {
+      "sha": "91d4a105f5d765ebd05793e048bf69fdaa58e9ff",
+      "short_sha": "91d4a105f5d",
+      "date": "2026-12-23T14:19:53+00:00",
+      "author": {
+        "name": "Ernesto Rodriguez Reina",
+        "email": "erreina@users.noreply.github.com"
+      },
+      "summary": "SERVER-142315 Reconcile recordIdsGroupId fast count at startup (#69954)"
+    },
+    {
+      "sha": "bb9e585c0cb31ede4a4c6a5896c3a3dc7c4b2a54",
+      "short_sha": "bb9e585c0cb",
+      "date": "2026-12-23T13:42:27+00:00",
+      "author": {
+        "name": "Yujin Kang Park",
+        "email": "36410031+ykangpark@users.noreply.github.com"
+      },
+      "summary": "SERVER-140252 Adapt / exclude noPassthorugh tests using standalone in DSC (#69297)"
+    },
     {
       "sha": "07e3b364447448d82b851883f970c77da4858765",
       "short_sha": "07e3b364447",
@@ -34649,10 +34889,74 @@
           "src/mongo/db/storage/storage_engine.h"
         ]
       }
+    },
+    {
+      "commit": {
+        "sha": "e92bb5bb5a7598a3ec2131d8e9f5d4d824e56d4d",
+        "short_sha": "e92bb5bb5a7",
+        "date": "2026-12-23T17:54:17+00:00",
+        "author": {
+          "name": "Zack Winter",
+          "email": "3457246+zackwintermdb@users.noreply.github.com"
+        },
+        "summary": "SERVER-142386: Run no_passthrough on three hosts (#69999)"
+      },
+      "strategy_name": "huge_commit",
+      "result": {
+        "expression": "(num_of_files >= 100 or num_of_lines >= 5000 or num_of_dirs > 10)",
+        "evaluated_vars": {
+          "num_of_files": 17,
+          "num_of_lines": 410,
+          "lines_added": 377,
+          "lines_deleted": 33,
+          "num_of_dirs": 11
+        }
+      }
+    },
+    {
+      "commit": {
+        "sha": "45a9581e7630bbb4e184c0d7ea9c21fbedb8bd42",
+        "short_sha": "45a9581e763",
+        "date": "2026-12-24T02:33:05+00:00",
+        "author": {
+          "name": "Dusan Vasiljevic",
+          "email": "dusan-vas-github@dusanv.com"
+        },
+        "summary": "SERVER-137936: Add wiredTigerEvictionThreadsFixed to server parameters (#70007)"
+      },
+      "strategy_name": "important_files",
+      "result": {
+        "matched_files": [
+          "src/mongo/db/storage/wiredtiger/wiredtiger_kv_engine.cpp"
+        ]
+      }
+    },
+    {
+      "commit": {
+        "sha": "35fac6e2922685cb73b82604fe19d1d6ad98ba3e",
+        "short_sha": "35fac6e2922",
+        "date": "2026-12-24T04:02:46+00:00",
+        "author": {
+          "name": "wt-vendoring-bot[bot]",
+          "email": "169275211+wt-vendoring-bot[bot]@users.noreply.github.com"
+        },
+        "summary": "Import wiredtiger: 80e05a288798a2cbaf8e8425475d1df966297545 from branch mongodb-master (#70021)"
+      },
+      "strategy_name": "huge_commit",
+      "result": {
+        "expression": "(num_of_files >= 100 or num_of_lines >= 5000 or num_of_dirs > 10)",
+        "evaluated_vars": {
+          "num_of_files": 16,
+          "num_of_lines": 2857,
+          "lines_added": 1695,
+          "lines_deleted": 1162,
+          "num_of_dirs": 12
+        }
+      }
     }
   ],
   "repo_url": "https://github.com/plebioda/percona-server-mongodb",
-  "generated_at": "2026-12-30 13:54:20",
+  "generated_at": "2026-12-31 14:06:34",
   "branch_name": "master",
   "display_name": "master"
 }

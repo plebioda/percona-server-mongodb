@@ -5,15 +5,15 @@
   "upstream_ref": "mongodb/master",
   "is_up_to_date": false,
   "divergence": {
-    "commits_behind": 3096,
-    "days_behind": 115,
-    "unmerged_oldest_age_days": 115.56669623668982,
-    "files_affected": 9725,
-    "total_additions": 787181,
-    "total_deletions": 209241,
+    "commits_behind": 3099,
+    "days_behind": 116,
+    "unmerged_oldest_age_days": 116.59328001565973,
+    "files_affected": 9727,
+    "total_additions": 787368,
+    "total_deletions": 209250,
     "date_range": {
       "first": "2026-09-07T00:30:56+00:00",
-      "last": "2026-12-24T10:42:36+00:00"
+      "last": "2026-12-24T17:40:49+00:00"
     }
   },
   "last_merged_commit": {
@@ -41,6 +41,36 @@
     "reason": "force:conflict"
   },
   "unmerged_commits": [
+    {
+      "sha": "d0681281a241b1c2f86132b16fa36cba32caacef",
+      "short_sha": "d0681281a24",
+      "date": "2026-12-24T17:40:49+00:00",
+      "author": {
+        "name": "Catalin Sumanaru",
+        "email": "catalin.sumanaru@mongodb.com"
+      },
+      "summary": "SERVER-142464 Accept 9046501 in agg_lookup_and_move_primary.js during shard transitions (#70111)"
+    },
+    {
+      "sha": "45433a87b81870b0248a858ae7ef318415424b5c",
+      "short_sha": "45433a87b81",
+      "date": "2026-12-24T16:02:09+00:00",
+      "author": {
+        "name": "Vadim Piven",
+        "email": "vadim@piven.tech"
+      },
+      "summary": "SERVER-142465 Handle ShutdownInProgress when restoring per-node knobs and parameters (#70109)"
+    },
+    {
+      "sha": "8003d86969a0baf4e05ad553ecc773d40acb889f",
+      "short_sha": "8003d86969a",
+      "date": "2026-12-24T11:17:19+00:00",
+      "author": {
+        "name": "Jack Keenan",
+        "email": "jack.keenan@mongodb.com"
+      },
+      "summary": "SERVER-141941 Expand timeseries bucket bounding rect so $geoIntersects does not prune points on S2 face seams (reland) (#70011)"
+    },
     {
       "sha": "4d3be72adff66196df5a0659334f15e04f05b101",
       "short_sha": "4d3be72adff",
@@ -34956,7 +34986,7 @@
     }
   ],
   "repo_url": "https://github.com/plebioda/percona-server-mongodb",
-  "generated_at": "2026-12-31 14:06:34",
+  "generated_at": "2027-01-01 14:44:50",
   "branch_name": "master",
   "display_name": "master"
 }
